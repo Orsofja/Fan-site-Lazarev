@@ -114,10 +114,22 @@ p>a {
 #showman {
     background-color: #EFE6E6;
     padding: 2%;
-    padding-bottom: 7vh;
+    padding-bottom: 2vh;
 }
-.img-showman {
-    width: 35vw;
+.showman-container {
+    width: 70%;
+}
+.bx-wrapper {
+    width: 30vw;
+    border: 0;
+    box-shadow: 1px 5px 5px rgba(0, 0, 0, 0.5);
+}
+.slider-showman img {
+    object-fit: cover;
+    width: inherit;
+    margin: 0;
+    box-shadow: none;
+    border-radius: 0;
 }
 #tour {
     display: flex;
@@ -167,7 +179,7 @@ footer>*{
     .img-lazer{
         width: 300px;
     }
-    .img-showman {
+    .bx-wrapper {
         width: 40vw;
     }
     .tour {
@@ -192,7 +204,7 @@ footer>*{
     .banner {
         height: 70vh;
     }
-    .img-lazer, .img-showman{
+    .img-lazer, .bx-wrapper{
         width: 40vw;
         margin: 1vh 0;
     }
@@ -273,7 +285,7 @@ footer>*{
         flex-direction: column;
         align-items: center;
     }
-    .img-lazer, .img-showman{
+    .img-lazer, .bx-wrapper{
         width: 65vw;
         margin: 2vh 0;
     }

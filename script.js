@@ -95,6 +95,13 @@ links.forEach(function (element) {
     })
 })
 
+$(document).ready(function () {
+    $('.slider-showman').bxSlider({
+        infiniteLoop: false,
+        hideControlOnEnd: true,
+    });
+});
+
 navigator.geolocation.getCurrentPosition(function (position) {
     let latitude = position.coords.latitude;
     let longitude = position.coords.longitude;
