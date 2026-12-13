@@ -4,6 +4,8 @@
     padding: 0;
     font-family: "Open Sans"
 }
+
+/* Шапка */
 header {
     background-color: #76041D;
     display: flex;
@@ -11,27 +13,36 @@ header {
     align-items: center;
     justify-content: flex-start;
 }
+
 .nav-base {
     width: 60%
 }
+
 .nav-small {
     display: none;
 }
+
 ul {
     display: flex;
     justify-content: space-around;
 }
+
 li{
     list-style: none;
 }
+
 li>a {
     text-decoration: none;
     color: white;
     font-size: 20px;
 }
+
+/* Основа сайта */
 main {
     background-color: #360612;
 }
+
+/* Баннер */
 .banner {
     background-image: url(Images/lazarevbanner.jpg);
     background-position-x: center;
@@ -41,6 +52,7 @@ main {
     font-size: 30px;
     height: 92vh;
 }
+
 .gradient-container {
     height: 100%;
     display: flex;
@@ -49,52 +61,66 @@ main {
     width: 100%;
     background-image: linear-gradient(90deg, rgba(54,6,18,1) 0%, rgba(255,0,0,0) 50%);
 }
+
 .incontainer {
     padding: 5% 4%;
 }
+
+/* Первая статья - О Персоне */
 section {
     font-size: 25px;
 }
+
 #about {
     background-color: #EFE6E6;
     padding: 1% 2% 2% 2%;
     border-radius: 20px;
     margin-bottom: 50px;
 }
+
 .about {
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
 }
+
 img {
     border-radius: 20px;
     box-shadow: 1px 5px 5px rgba(0, 0, 0, 0.5);
 }
+
 .img-lazer{
     width: 320px;
 }
+
 .about-container>p {
     font-weight: 500;
     width: 95%;
     margin-top: 2vh;
 }
+
 p>a {
     text-decoration: none;
     color: #76041D;
 }
+
+/* Вторая статья - Песни */
 #songs{
     padding: 2%;
     background-color: #eaeaea;
 }
+
 .songs {
     display: flex;
     width: 100%;
     justify-content: space-around;
     padding: 5vh 0;
 }
+
 .song-img {
     width: 20vw;
 }
+
 .btn {
     background-image: linear-gradient(90deg, #9C1134, #360612);
     color: white;
@@ -107,23 +133,29 @@ p>a {
     box-shadow: 1px 3px 5px rgba(0, 0, 0, 0.5);
     width: fit-content;
 }
+
 .gap {
     height: 10vh;
     background: linear-gradient(0deg, #eaeaea 0%, #76041d 40%, #76041d 60%, #efe6e6 100%);
 }
+
+/* Третья статья - О туре */
 #showman {
     background-color: #EFE6E6;
     padding: 2%;
     padding-bottom: 2vh;
 }
+
 .showman-container {
     width: 70%;
 }
+
 .bx-wrapper {
     width: 30vw;
     border: 0;
     box-shadow: 1px 5px 5px rgba(0, 0, 0, 0.5);
 }
+
 .slider-showman img {
     object-fit: cover;
     width: inherit;
@@ -131,18 +163,22 @@ p>a {
     box-shadow: none;
     border-radius: 0;
 }
+
+/* Карта и поиск */
 #tour {
     display: flex;
     background-color: #efe6e6;
     border-bottom-right-radius: 20px;
     border-bottom-left-radius: 20px;
 }
+
 .tour {
     padding: 3vh 1vw 0 2%;
     height: 85vh;
     width: 23%;
     font-size: 20px;
 }
+
 .finder {
     margin: 20px 0;
     width: 18vw;
@@ -153,19 +189,25 @@ p>a {
     border-radius: 15px;
     box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.7);
 }
+
 #map {
     height: 85vh;
     width: 77%;
 }
+
+/* Подвал */
 footer {
     background-color: #360612;
     color: white;
     display: flex;
     justify-content: flex-end;
 }
+
 footer>*{
     padding: 1vh 2%;
 }
+
+/* Адаптивность */
 @media (max-width: 1025px){
     .nav-base {
         width: 70%

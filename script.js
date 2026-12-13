@@ -2,6 +2,7 @@ let condition = true;
 let start = 0;
 let end = 0;
 
+// Код бургер-меню
 $('.nav-small-icon').click(function () {
     if(condition) {
         forward();
@@ -25,6 +26,7 @@ $('.container').on('touchend', function (event) {
     }
 })
 
+// Функции бургера
 function forward() {
     anime({
         targets: '.nav-small',
@@ -81,6 +83,7 @@ function backward() {
     condition = !condition;
 }
 
+// Плавная прокрутка сайта
 let links = document.querySelectorAll(".scroll");
 let targetID;
 links.forEach(function (element) {
@@ -102,6 +105,7 @@ $(document).ready(function () {
     });
 });
 
+// Карта и Поиск (В разработке)
 navigator.geolocation.getCurrentPosition(function (position) {
     let latitude = position.coords.latitude;
     let longitude = position.coords.longitude;
